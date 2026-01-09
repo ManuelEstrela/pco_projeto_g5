@@ -1056,7 +1056,7 @@ public class SistemaController {
     public void setStocks(Map<Long, Stock> stocks) { this.stocks = stocks; }
     public void setLotes(Map<Long, Lote> lotes) { this.lotes = lotes; }
     public void setRecepcoes(Map<Long, Recepcao> recepcoes) { this.recepcoes = recepcoes; }
-    public void setLojas(Map<Long, Lojas> lojas) { this.lojas = lojas; }
+    public void setLojas(Map<Long, Loja> lojas) { this.lojas = lojas; }
     public void setEncomendas(Map<Long, Encomenda> encomendas) { this.encomendas = encomendas; }
     public void setExpedicoes(Map<Long, Expedicao> expedicoes) { this.expedicoes = expedicoes; }
     public void setTransportadores(Map<Long, Transportador> transportadores) { this.transportadores = transportadores; }
