@@ -1,0 +1,75 @@
+# SISTEMA DE GESTÃO DE ARMAZÉM - DADOS INICIAIS
+# Este ficheiro contém os dados de exemplo para o sistema
+# Formato: campo1|campo2|campo3|...
+
+[UTILIZADORES]
+# Formato: id|papel|primeiroNome|ultimoNome|email|nomeUtilizador|password
+1|Administrador|Admin|Sistema|admin@warehouse.com|admin|admin123
+2|OperadorRecepcao|João|Silva|joao.silva@warehouse.com|joao|recepcao123
+3|OperadorArmazem|Maria|Santos|maria.santos@warehouse.com|maria|armazem123
+4|OperadorSelecao|Pedro|Costa|pedro.costa@warehouse.com|pedro|selecao123
+5|GestorLogistico|Ana|Ferreira|ana.ferreira@warehouse.com|ana|gestor123
+
+[FORNECEDORES]
+# Formato: id|nome|email|telefone|ativo
+1|Frutas do Atlântico Lda|geral@frutasatlantico.pt|+351 291 123 456|true
+2|Lacticínios Açorianos|logistica@lacticinios.pt|+351 291 234 567|true
+3|Carnes e Enchidos SA|comercial@carnes.pt|+351 291 345 678|true
+4|Bebidas Regionais Lda|encomendas@bebidas.pt|+351 291 456 789|true
+
+[PRODUTOS]
+# Formato: id|sku|nome|unidadeMedida|restricoes|exigeValidade|dataCriacao
+1|FRT001|Maçãs Fuji|kg|NONE|true|2024-01-15
+2|FRT002|Laranjas|kg|NONE|true|2024-01-15
+3|LAT001|Leite Gordo|litros|frio|true|2024-01-20
+4|LAT002|Queijo Ilha|kg|frio|true|2024-01-20
+5|CAR001|Bifes de Vaca|kg|frio|true|2024-01-25
+6|BEB001|Água Mineral 1.5L|unidade|NONE|false|2024-02-01
+7|BEB002|Sumo Laranja Natural|litros|frio|true|2024-02-01
+8|FRT003|Bananas|kg|NONE|true|2024-02-10
+9|LAT003|Iogurte Natural|unidade|frio|true|2024-02-15
+10|CAR002|Frango Inteiro|kg|frio|true|2024-02-20
+
+[LOCALIZACOES]
+# Formato: id|tipo|descricao|capacidadeMaxima|suportaFrio|suportaPerigoso
+1|Armazenamento|Estante A1|1000|false|false
+2|Armazenamento|Estante A2|1000|false|false
+3|Armazenamento|Frigorífico B1|500|true|false
+4|Armazenamento|Frigorífico B2|500|true|false
+5|Armazenamento|Solo C1|2000|false|false
+6|Quarentena|Zona Quarentena Q1|200|false|false
+7|Doca|Doca de Carga 1|100|false|false
+8|Doca|Doca de Carga 2|100|false|false
+
+[LOJAS]
+# Formato: id|codigo|nome|morada|ativa
+1|PDL001|Loja Ponta Delgada Centro|Av. Infante D. Henrique, 9500 Ponta Delgada|true
+2|PDL002|Loja Ponta Delgada Norte|Rua do Contador, 9500 Ponta Delgada|true
+3|RGR001|Loja Ribeira Grande|Largo da Matriz, 9600 Ribeira Grande|true
+4|VFR001|Loja Vila Franca|Rua Principal, 9680 Vila Franca do Campo|true
+
+[TRANSPORTADORES]
+# Formato: id|nome|contacto|email|ativo
+1|Transportes Rápidos Lda|+351 291 123 456|geral@transportesrapidos.pt|true
+2|Logística Açores SA|+351 291 234 567|comercial@logisticaacores.pt|true
+3|Entregas Express|+351 291 345 678|info@entregasexpress.pt|true
+
+[LOTES]
+# Formato: id|codigoLote|produtoId|dataFabrico|dataValidade|quantidadeInicial|quantidadeAtual|estado
+1|MAC20240115|1|2024-01-15|2024-02-15|200|180|disponivel
+2|LAR20240115|2|2024-01-15|2024-02-15|150|150|disponivel
+3|LEI20240120|3|2024-01-20|2024-02-05|100|80|disponivel
+4|QIJ20240120|4|2024-01-20|2024-03-20|50|45|disponivel
+5|BIF20240125|5|2024-01-25|2024-02-10|80|75|disponivel
+6|AGU20240201|6|2024-02-01|NULL|500|480|disponivel
+7|SUM20240201|7|2024-02-01|2024-02-20|100|95|disponivel
+
+[STOCKS]
+# Formato: id|produtoId|localizacaoId|loteId|quantidade|quantidadeReservada|estado
+1|1|1|1|180|0|disponivel
+2|2|1|2|150|0|disponivel
+3|3|3|3|80|0|disponivel
+4|4|3|4|45|0|disponivel
+5|5|4|5|75|0|disponivel
+6|6|5|6|480|0|disponivel
+7|7|3|7|95|0|disponivel
