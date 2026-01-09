@@ -1,0 +1,39 @@
+# SISTEMA DE GESTÃO DE ARMAZÉM - DADOS PERSISTENTES
+# Gerado em: 2026-01-09T13:25:18.8267599
+# Formato: campo1|campo2|campo3|...
+
+[UTILIZADORES]
+# Formato: id|papel|primeiroNome|ultimoNome|email|nomeUtilizador|password
+1|Administrador|Admin|Sistema|admin@warehouse.com|admin|admin123
+2|OperadorRecepcao|João|Silva2|joao.silva2@gmail.com|joao2|123456
+
+[FORNECEDORES]
+# Formato: id|nome|email|telefone|ativo
+1|Fornecedor Teste|teste@fornecedor.pt|296999999|true
+
+[PRODUTOS]
+# Formato: id|sku|nome|unidadeMedida|restricoes|exigeValidade|dataCriacao
+1|TEST001|Produto Teste|unidade|NONE|false|2026-01-09
+2|TEST002|Produto Teste 2|kg|frio|true|2026-01-09
+
+[LOCALIZACOES]
+# Formato: id|tipo|descricao|capacidadeMaxima|suportaFrio|suportaPerigoso
+1|Armazenamento|Estante A1|1000|false|false
+2|Armazenamento|Frigorífico B1|500|true|false
+3|Doca|Doca de Carga 1|100|false|false
+5|Armazenamento||50|true|false
+
+[LOJAS]
+# Formato: id|codigo|nome|morada|ativa
+1|1|Loja Teste Editado|Rua teste 123|true
+
+[TRANSPORTADORES]
+# Formato: id|nome|contacto|email|ativo
+1|Transportes Rápidos Lda|+351 291 123 456|geral@transportesrapidos.pt|true
+
+[LOTES]
+# Formato: id|codigoLote|produtoId|dataFabrico|dataValidade|quantidadeInicial|quantidadeAtual|estado
+
+[STOCKS]
+# Formato: id|produtoId|localizacaoId|loteId|quantidade|quantidadeReservada|estado
+
